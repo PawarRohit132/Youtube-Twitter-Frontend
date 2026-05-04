@@ -49,7 +49,7 @@ export const userLogin = createAsyncThunk(
   "login",
   async (data, { rejectWithValue }) => {
     try {
-      const response = await axiosInstance.post(`${import.meta.env.VITE_SERVER_URL}/api/v1/users/login`, data, {
+      const response = await axiosInstance.post(`/api/v1/users/login`, data, {
         withCredentials: true,
       });
       const username = response.data.data.user.username;
